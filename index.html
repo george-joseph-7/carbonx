@@ -16,11 +16,11 @@
 <body>
 
 <header class="nav">
-  <a href="#top" class="nav-logo" aria-label="CarbonX home"><img src="assets/carbonx-logo.webp" alt="CarbonX" width="1039" height="185"></a>
+  <a href="index.html" class="nav-logo" aria-label="CarbonX home"><img src="assets/carbonx-logo.webp" alt="CarbonX" width="1039" height="185"></a>
   <div class="nav-data">RSET IEDC&nbsp; / &nbsp;KOCHI, IN</div>
   <nav class="nav-links">
     <a href="#tracks">Tracks</a>
-    <a href="#about">About</a>
+    <a href="#event">About</a>
     <a href="#signal">Signal</a>
   </nav>
   <a class="btn btn-ghost nav-register" href="#signal">Get updates ↗</a>
@@ -47,9 +47,9 @@
       <div class="hero-tracks">
         <a class="explore" href="#tracks">Explore the tracks</a>
         <ul>
-          <li><a href="#track-veg">Vegathon</a></li>
-          <li><a href="#track-signal">Signalthon</a></li>
-          <li><a href="#track-electro">Electrothon</a></li>
+          <li><a href="vegathon.html">Vegathon</a></li>
+          <li><a href="signalthon.html">Signalthon</a></li>
+          <li><a href="electrothon.html">Electrothon</a></li>
         </ul>
       </div>
     </div>
@@ -58,7 +58,6 @@
       <span>Edition / 02</span>
       <span>3 new tracks</span>
       <span>42 hours of building</span>
-      <span>Scroll to transmit ↓</span>
     </div>
   </section>
 
@@ -103,10 +102,48 @@
     </div>
   </section>
 
+  <!-- THE EVENT -->
+  <section id="event" class="section event">
+    <div class="container">
+      <div class="section-index">02 / The event</div>
+      <div class="event-grid reveal">
+        <div>
+          <p class="eyebrow"><i></i>About the event</p>
+          <h2 class="display">Engineered by<br><em>ECE, RSET.</em></h2>
+        </div>
+        <div class="event-copy">
+          <p class="lead">CarbonX is the flagship hackathon of the Department of Electronics and Communication Engineering at Rajagiri School of Engineering &amp; Technology. This edition runs as a dedicated track within HackS’US V, the innovation event organised by RSET IEDC and IIC RSET.</p>
+          <p>CarbonX centres on hardware-first innovation: embedded systems, electronics and engineering problem solving. Participants get the space to design, prototype and validate solutions built for the real world.</p>
+          <p>While hosted under HackS’US this year, CarbonX remains under the full technical ownership of the department and is set to grow into an annual, independently run hackathon. Its continued collaboration with the Centre for Development of Advanced Computing (C-DAC) reinforces a focus on indigenous technology and deep-tech.</p>
+        </div>
+      </div>
+
+      <ul class="partners reveal" aria-label="Organisers and partners">
+        <li><span>Curated by</span>Dept. of ECE, RSET</li>
+        <li><span>Hosted under</span>HackS’US V</li>
+        <li><span>Organised by</span>Electronauts</li>
+        <li><span>In collaboration with</span>C-DAC</li>
+      </ul>
+
+      <div class="venue reveal">
+        <div class="venue-text">
+          <p class="eyebrow"><i></i>The venue</p>
+          <h3>Rajagiri School of Engineering &amp; Technology</h3>
+          <p>Set in the heart of Kochi’s technology corridor, RSET sits minutes from Infopark and SmartCity. World-class infrastructure and a calm, green campus make it a natural home for HackS’US V, where technology meets opportunity.</p>
+        </div>
+        <dl class="venue-facts">
+          <div><dt>Location</dt><dd>Kochi, Kerala</dd></div>
+          <div><dt>Nearby</dt><dd>Infopark &amp; SmartCity</dd></div>
+          <div><dt>Dates</dt><dd>15–17 January 2027</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
   <!-- TRACKS -->
   <section id="tracks" class="section tracks">
     <div class="container">
-      <div class="section-index">02 / Pick a disturbance</div>
+      <div class="section-index">03 / Pick a disturbance</div>
       <div class="tracks-head reveal">
         <div>
           <p class="eyebrow"><i></i>Three channels / one system</p>
@@ -116,31 +153,31 @@
       </div>
 
       <div class="track-grid">
-        <article class="track reveal" id="track-veg" style="--hue:#7a5cff">
+        <article class="track reveal" style="--hue:#7a5cff">
           <span class="track-index">Track_01</span>
           <div class="track-icon" aria-hidden="true">◒</div>
-          <h3>Vegathon</h3>
-          <p class="track-line">Grow a better answer.</p>
-          <button class="trigger" aria-expanded="false">Open channel <b>↘</b></button>
-          <div class="detail"><div><p>For builders wiring food, climate, biology and everyday life into smarter living systems.</p><small>Full brief / incoming</small></div></div>
+          <h3 style="view-transition-name:title-vegathon">Vegathon</h3>
+          <p class="track-line">Build on indigenous silicon.</p>
+          <p class="track-desc">An embedded-systems hackathon built on C-DAC’s VEGA RISC-V processors, from firmware to working device.</p>
+          <a class="track-link" href="vegathon.html">Explore track <b>→</b></a>
         </article>
 
-        <article class="track reveal" id="track-electro" style="--hue:#5170ff">
+        <article class="track reveal" style="--hue:#5170ff">
           <span class="track-index">Track_02</span>
           <div class="track-icon" aria-hidden="true">ϟ</div>
-          <h3>Electrothon</h3>
+          <h3 style="view-transition-name:title-electrothon">Electrothon</h3>
           <p class="track-line">Make hardware hit harder.</p>
-          <button class="trigger" aria-expanded="false">Open channel <b>↘</b></button>
-          <div class="detail"><div><p>For circuit benders and hardware obsessives creating the next useful electronic system.</p><small>Full brief / incoming</small></div></div>
+          <p class="track-desc">For circuit benders and hardware obsessives creating the next useful electronic system.</p>
+          <a class="track-link" href="electrothon.html">Explore track <b>→</b></a>
         </article>
 
-        <article class="track reveal" id="track-signal" style="--hue:#3fa2ff">
+        <article class="track reveal" style="--hue:#3fa2ff">
           <span class="track-index">Track_03</span>
           <div class="track-icon" aria-hidden="true">⌁</div>
-          <h3>Signalthon</h3>
+          <h3 style="view-transition-name:title-signalthon">Signalthon</h3>
           <p class="track-line">Find a pattern in the static.</p>
-          <button class="trigger" aria-expanded="false">Open channel <b>↘</b></button>
-          <div class="detail"><div><p>For teams sensing, communicating and translating real-world data into meaningful action.</p><small>Full brief / incoming</small></div></div>
+          <p class="track-desc">Antennas, radio waves and signal processing: teams sensing, communicating and translating real-world signals into meaningful action.</p>
+          <a class="track-link" href="signalthon.html">Explore track <b>→</b></a>
         </article>
       </div>
     </div>
@@ -149,7 +186,7 @@
   <!-- PROTOCOL -->
   <section class="section protocol">
     <div class="container">
-      <div class="section-index">03 / The protocol</div>
+      <div class="section-index">04 / The protocol</div>
       <div class="reveal">
         <p class="eyebrow"><i></i>One weekend / no autopilot</p>
         <h2 class="display">Bring a team.<br>Leave a <em>mark.</em></h2>

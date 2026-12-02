@@ -24,14 +24,6 @@ if (hero && emblem && !reduceMotion) {
   });
 }
 
-// Track cards: open / close details
-document.querySelectorAll('.trigger').forEach(button => {
-  button.addEventListener('click', () => {
-    const open = button.closest('.track').classList.toggle('open');
-    button.setAttribute('aria-expanded', open);
-  });
-});
-
 // Reveal on scroll
 const observer = new IntersectionObserver(entries => {
   entries.forEach(entry => {
@@ -44,7 +36,7 @@ const observer = new IntersectionObserver(entries => {
 document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
 // Sign-up form
-document.querySelector('.signal-form').addEventListener('submit', e => {
+document.querySelector('.signal-form')?.addEventListener('submit', e => {
   e.preventDefault();
   e.currentTarget.querySelector('.status').textContent = 'SIGNAL RECEIVED. WE’LL TRANSMIT WHEN CARBONX GOES LIVE.';
   e.currentTarget.reset();
