@@ -105,13 +105,9 @@ h1,h2,h3,p{margin:0}
 .track:hover{border-color:color-mix(in srgb,var(--hue) 65%,transparent);transform:translateY(-4px);box-shadow:0 24px 60px -24px color-mix(in srgb,var(--hue) 60%,transparent)}
 .track:hover::before{opacity:.45;transform:scale(1.15)}
 .track::before{display:none}
-.track-art{position:relative;height:190px;margin:-34px -32px 28px;color:var(--hue);border-bottom:1px solid var(--line);background:
-  radial-gradient(ellipse 55% 75% at 50% 50%,color-mix(in srgb,var(--hue) 22%,transparent),transparent 72%),
-  linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/20px 20px,
-  linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/20px 20px,
-  rgba(3,4,15,.55)}
-.track-art svg{width:100%;height:100%;padding:10px;filter:drop-shadow(0 0 6px color-mix(in srgb,var(--hue) 65%,transparent));transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.track:hover .track-art svg{transform:scale(1.045)}
+.track-art{position:relative;height:200px;margin:-34px -32px 28px;color:color-mix(in srgb,var(--hue) 70%,#fff);border-bottom:1px solid var(--line);background:rgba(3,4,15,.6)}
+.track-art svg{width:100%;height:100%;padding:12px 8px;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.track:hover .track-art svg{transform:scale(1.03)}
 .track-meta{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
 .track-index{font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--dim)}
 .track-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:11px;border:1px solid color-mix(in srgb,var(--hue) 50%,transparent);background:color-mix(in srgb,var(--hue) 12%,transparent);color:#fff}
